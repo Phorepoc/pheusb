@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-1.0 */
+ * SPDX-License-Identifier: BSD-2-Clause */
 
 /* phe_usb_hc.c -- attaches FreeBSD's host controller drivers (unmodified, third_party/freebsd-usb: ehci.c through
  * generic_ehci.c, ohci.c) to the controllers the board layer lists, on a "pci" root bus of FreeBSD's stand/kshim
